@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#2B2D45"
+
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="10dp">
+        <TextView
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Health and Wellness"
+            android:textColor="#FFEB3B"
+            android:textSize="30sp"
+            android:textAlignment="center"
+            android:textStyle="bold"
+            android:layout_marginTop="30dp"
+            android:background="@drawable/shape1"
+            android:padding="20dp"/>
+
+
+        <com.google.android.gms.ads.AdView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="10dp"
+            android:id="@+id/adview"
+            app:adSize="BANNER"
+            app:adUnitId="ca-app-pub-3940256099942544/6300978111"
+            />
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="10dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/image2" />
+
+
+        <HorizontalScrollView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <Button
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="About us"
+                    android:textSize="22sp"
+                    android:textColor="#fff"
+                    android:backgroundTint="#000"
+                    android:padding="15dp"
+                    android:layout_margin="10dp"
+                    android:id="@+id/about_us"/>
+                <Button
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Our services"
+                    android:textSize="22sp"
+                    android:textColor="#fff"
+                    android:backgroundTint="#000"
+                    android:padding="15dp"
+                    android:layout_margin="10dp"
+                    android:id="@+id/services"/>
+                <Button
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Contact us"
+                    android:textSize="22sp"
+                    android:textColor="#fff"
+                    android:backgroundTint="#000"
+                    android:padding="15dp"
+                    android:layout_margin="10dp"
+                    android:id="@+id/contact_us"/>
+                <Button
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Sign up"
+                    android:textSize="22sp"
+                    android:textColor="#fff"
+                    android:backgroundTint="#000"
+                    android:padding="15dp"
+                    android:layout_margin="10dp"
+                    android:id="@+id/sign_up"/>
+
+
+
+            </LinearLayout>
+        </HorizontalScrollView>
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Healthy recipes"
+            android:textColor="@color/white"
+            android:textSize="22sp"
+            android:padding="10dp"
+            android:layout_margin="10dp"
+            android:backgroundTint="#673AB7"
+            android:id="@+id/healthy_recipes"/>
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nutrition Advice"
+            android:textColor="@color/white"
+
+            android:textSize="22sp"
+            android:layout_margin="10dp"
+            android:padding="10dp"
+            android:backgroundTint="#673AB7"
+            android:id="@+id/nutrition_advice"/>
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hydration Alert"
+            android:textColor="@color/white"
+            android:textSize="22sp"
+            android:layout_margin="10dp"
+            android:padding="10dp"
+            android:backgroundTint="#673AB7"
+            android:id="@+id/hydration_alert"/>
+
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Meditation"
+            android:textColor="@color/white"
+            android:textSize="22sp"
+            android:layout_margin="10dp"
+            android:padding="10dp"
+            android:backgroundTint="#673AB7"
+            android:id="@+id/meditation"
+
+            />
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Start Exercise"
+            android:textColor="@color/white"
+            android:textSize="22sp"
+            android:layout_margin="10dp"
+            android:padding="10dp"
+            android:backgroundTint="#673AB7"
+            android:id="@+id/start_exercise"
+            />
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Daily Motivation"
+            android:textColor="@color/white"
+            android:textSize="22sp"
+            android:layout_margin="10dp"
+            android:padding="10dp"
+            android:backgroundTint="#673AB7"
+            android:id="@+id/daily_motivation"/>
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Weekly Goals"
+            android:textColor="@color/white"
+            android:textSize="22sp"
+            android:layout_margin="10dp"
+            android:padding="10dp"
+            android:backgroundTint="#673AB7"
+            android:id="@+id/weekly_goals"/>
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Check progress"
+            android:textColor="@color/white"
+            android:textSize="22sp"
+            android:layout_margin="10dp"
+            android:padding="10dp"
+            android:backgroundTint="#673AB7"
+            android:id="@+id/check_progress"/>
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/notifyBtn"
+            android:text="send Notification"
+            android:textColor="#000"
+            android:background="@color/cardview_light_background"/>
+
+
+
+
+
+
+    </LinearLayout>
+
+</ScrollView>
